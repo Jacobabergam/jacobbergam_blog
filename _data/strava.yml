@@ -1,5 +1,5 @@
 ---
-fetched_at: '2026-12-28T02:07:59Z'
+fetched_at: '2026-12-29T02:12:31Z'
 activities:
 - id: 21491569607
   name: Peloton - 48 min Just Ride
@@ -13,20 +13,6 @@ activities:
   max_speed_kph: 40.1
   total_elevation_gain_m: 0.0
   url: https://www.strava.com/activities/21491569607
-  device_name: Peloton Bike
-  brand: peloton
-- id: 21491264114
-  name: Peloton - Just Ride
-  type: Ride
-  sport_type: Ride
-  start_date: '2026-12-27T23:29:36Z'
-  distance_km: 0.21
-  moving_time_minutes: 0.5
-  elapsed_time_minutes: 0.5
-  average_speed_kph: 28.15
-  max_speed_kph: 33.05
-  total_elevation_gain_m: 0.0
-  url: https://www.strava.com/activities/21491264114
   device_name: Peloton Bike
   brand: peloton
 - id: 20461478225
@@ -146,5 +132,19 @@ activities:
   max_speed_kph: 38.09
   total_elevation_gain_m: 0.0
   url: https://www.strava.com/activities/20245467564
+  device_name: Peloton Bike
+  brand: peloton
+- id: 20147268936
+  name: Peloton - 42 min Just Ride
+  type: Ride
+  sport_type: Ride
+  start_date: '2026-09-12T16:22:40Z'
+  distance_km: 18.79
+  moving_time_minutes: 42.7
+  elapsed_time_minutes: 42.7
+  average_speed_kph: 26.43
+  max_speed_kph: 38.95
+  total_elevation_gain_m: 0.0
+  url: https://www.strava.com/activities/20147268936
   device_name: Peloton Bike
   brand: peloton
