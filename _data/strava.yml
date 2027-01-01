@@ -1,6 +1,34 @@
 ---
-fetched_at: '2026-12-31T02:07:27Z'
+fetched_at: '2027-01-01T02:07:27Z'
 activities:
+- id: 21539606593
+  name: 20 min London Ride with Cliff Dwenger
+  type: Ride
+  sport_type: Ride
+  start_date: '2026-12-31T22:23:18Z'
+  distance_km: 0.25
+  moving_time_minutes: 20.0
+  elapsed_time_minutes: 20.0
+  average_speed_kph: 0.75
+  max_speed_kph: 13.03
+  total_elevation_gain_m: 0.0
+  url: https://www.strava.com/activities/21539606593
+  device_name: Peloton Bike
+  brand: peloton
+- id: 21539275488
+  name: 10 min Amsterdam Ride
+  type: Ride
+  sport_type: Ride
+  start_date: '2026-12-31T21:47:27Z'
+  distance_km: 0.56
+  moving_time_minutes: 7.6
+  elapsed_time_minutes: 7.6
+  average_speed_kph: 4.45
+  max_speed_kph: 14.54
+  total_elevation_gain_m: 0.0
+  url: https://www.strava.com/activities/21539275488
+  device_name: Peloton Bike
+  brand: peloton
 - id: 21491569607
   name: Peloton - 48 min Just Ride
   type: Ride
@@ -118,33 +146,5 @@ activities:
   max_speed_kph: 30.46
   total_elevation_gain_m: 0.0
   url: https://www.strava.com/activities/20291580649
-  device_name: Peloton Bike
-  brand: peloton
-- id: 20245467564
-  name: Peloton - 46 min Just Ride
-  type: Ride
-  sport_type: Ride
-  start_date: '2026-09-19T18:45:19Z'
-  distance_km: 20.62
-  moving_time_minutes: 46.0
-  elapsed_time_minutes: 46.0
-  average_speed_kph: 26.88
-  max_speed_kph: 38.09
-  total_elevation_gain_m: 0.0
-  url: https://www.strava.com/activities/20245467564
-  device_name: Peloton Bike
-  brand: peloton
-- id: 20147268936
-  name: Peloton - 42 min Just Ride
-  type: Ride
-  sport_type: Ride
-  start_date: '2026-09-12T16:22:40Z'
-  distance_km: 18.79
-  moving_time_minutes: 42.7
-  elapsed_time_minutes: 42.7
-  average_speed_kph: 26.43
-  max_speed_kph: 38.95
-  total_elevation_gain_m: 0.0
-  url: https://www.strava.com/activities/20147268936
   device_name: Peloton Bike
   brand: peloton
