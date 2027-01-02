@@ -1,6 +1,20 @@
 ---
-fetched_at: '2027-01-01T02:07:27Z'
+fetched_at: '2027-01-02T02:06:56Z'
 activities:
+- id: 21550899604
+  name: Peloton - 60 min Entertainment Ride
+  type: Ride
+  sport_type: Ride
+  start_date: '2027-01-01T23:22:17Z'
+  distance_km: 25.07
+  moving_time_minutes: 60.3
+  elapsed_time_minutes: 60.3
+  average_speed_kph: 24.94
+  max_speed_kph: 31.39
+  total_elevation_gain_m: 0.0
+  url: https://www.strava.com/activities/21550899604
+  device_name: Peloton Bike
+  brand: peloton
 - id: 21539606593
   name: 20 min London Ride with Cliff Dwenger
   type: Ride
@@ -132,19 +146,5 @@ activities:
   max_speed_kph: 39.02
   total_elevation_gain_m: 0.0
   url: https://www.strava.com/activities/20357829345
-  device_name: Peloton Bike
-  brand: peloton
-- id: 20291580649
-  name: Peloton - 61 min Entertainment Ride
-  type: Ride
-  sport_type: Ride
-  start_date: '2026-09-23T04:08:44Z'
-  distance_km: 27.88
-  moving_time_minutes: 61.5
-  elapsed_time_minutes: 61.5
-  average_speed_kph: 27.21
-  max_speed_kph: 30.46
-  total_elevation_gain_m: 0.0
-  url: https://www.strava.com/activities/20291580649
   device_name: Peloton Bike
   brand: peloton
